@@ -33,7 +33,7 @@ Para visualizar este projeto localmente, siga os passos abaixo:
 1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/seu-usuario/seu-repositorio.git
+   git clone https://github.com/rd-oliveira/projeto-social.git
    cd seu-repositorio
    ```
 
