@@ -1,4 +1,4 @@
-# 💻 Projeto de Aprendizado: HTML & CSS
+# 💻 Projeto Redes Sociais
 
 Este projeto foi desenvolvido como parte do meu processo de aprendizado em **HTML** e **CSS**, com foco nos seguintes conceitos:
 
