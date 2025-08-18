@@ -14,7 +14,7 @@ body {
 }
 
 body {
-    background: url("../images/fundo-madeira.jpg") no-repeat top center;
+    background: url("../images/background.jpg") no-repeat top center;
     background-size: cover;
     background-attachment: fixed;
 }
@@ -29,17 +29,17 @@ section#telefone {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    height: 627px;
-    width: 311px;
-    background: url("../images/frame-iphone.png") no-repeat;
+    width: 300px;
+    height: 600px;
+    background: url("../images/smartphone.png") no-repeat;
 }
 
 iframe#tela {
     position: relative;
-    top: 76px;
+    top: 65px;
     left: 20px;
-    width: 268px;
-    height: 473px;
+    width: 256.6px;
+    height: 470px;
 }
 
 section#redes-sociais {
@@ -59,5 +59,5 @@ section#redes-sociais img {
 section#redes-sociais img:hover {
     border: 2px solid rgba(255, 255, 255, 0.6);
     transform: scale(1.2) translate(-3px, -3px) rotate(10deg);
-    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4);
+    box-shadow: 0px 0px 10px 5px rgba(255, 255, 255, 0.438);
 }
